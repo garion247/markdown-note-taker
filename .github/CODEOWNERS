@@ -1,0 +1,19 @@
+# CODEOWNERS - Automatically request reviews based on file paths
+    # See: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners
+
+    # Default owners for everything in the repo
+    *       @${GH_USER}
+
+    # JavaScript files owned by the dev team
+    *.js    @${GH_USER}
+
+    # Documentation owned by the docs team
+    *.md    @${GH_USER}
+
+    # CI/CD configuration
+    .github/workflows/  @${GH_USER}
+
+    # Security-sensitive files require security team review
+    SECURITY.md         @${GH_USER}
+    .github/CODEOWNERS  @${GH_USER}
+    EOF
