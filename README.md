@@ -1,10 +1,10 @@
 # Markdown Note Taker
 
-A simple command-line tool for creating and organizing markdown notes.
-
 ![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)
 ![Node.js](https://img.shields.io/badge/Node.js-18%2B-green.svg)
 ![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)
+
+A simple command-line tool for creating and organizing markdown notes.
 
 ## Features
 
@@ -16,14 +16,41 @@ A simple command-line tool for creating and organizing markdown notes.
 
 - [Node.js](https://nodejs.org/) version 18 or higher
 
+## Installation
+
+Clone the repository and navigate into the project directory:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/markdown-note-taker.git
+cd markdown-note-taker
+```
+
+Replace `YOUR_USERNAME` with your GitHub username. You will push the repository to GitHub in Task 6.
+
 ## Usage
 
+Open a terminal and start a Node.js interactive session:
+
+```bash
+node
+```
+
+Then import and call the function:
+
 ```javascript
-const { createNote } = require('./app');
-createNote('Meeting Notes', 'Discussed project timeline and deliverables.');
+const { createNote } = require("./app");
+createNote("Meeting Notes", "Discussed project timeline and deliverables.");
+```
+
+This creates a file named `meeting-notes.md` in the current directory containing the body text you provided. Exit the session when done:
+
+```javascript
+.exit
 ```
 
 ## Project Structure
+
+The repository is organized as follows:
 
 ```
 markdown-note-taker/
@@ -34,20 +61,17 @@ markdown-note-taker/
 └── .gitignore          # Git ignore rules
 ```
 
-## What You Will Do
-
-In the exercises you will build a professional repository structure around this app:
-- Write a detailed README with badges and usage examples (this file is your starting point)
-- Add an MIT LICENSE file
-- Create a CONTRIBUTING.md with guidelines for contributors
-- Add a comprehensive `.gitignore` for Node.js projects
-- Push to GitHub with `gh repo create`
-- Add advanced files: CODEOWNERS, SECURITY.md, and issue templates in `.github/`
+You will create `LICENSE`, `CONTRIBUTING.md`, and `.gitignore` in Tasks 3, 4, and 5.
 
 ## Contributing
 
-Contributions are welcome! Please read CONTRIBUTING.md for guidelines.
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting a pull request. It covers the code of conduct, how to report bugs, suggest features, and submit changes.
 
 ## License
 
-This project is licensed under the MIT License — see the LICENSE file for details.
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for the full text. MIT allows anyone to use, modify, and distribute the code as long as the original copyright notice is included.
+
+## Acknowledgments
+
+- Built as part of the GH-900 GitHub Fundamentals course
+- Inspired by the need for simple note-taking tools
